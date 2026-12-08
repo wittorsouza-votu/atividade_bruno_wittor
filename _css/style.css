@@ -1,0 +1,30 @@
+body{
+    background-image: url(../_image/image.png);
+    background-position: center;
+    background-size: auto;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+li{
+    height: 40PX;
+}
+a{
+    
+    font-size: 50px;
+}
+label{
+    font-size: 40px;
+}
+h1{
+    text-align: center;
+    background-color: red;
+}
+footer{
+    background-color: red;
+    height: 250px;
+}
+button{
+    width: 100px;
+    height: 30px;
+    background-color: black ;
+}
